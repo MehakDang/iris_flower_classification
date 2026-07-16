@@ -47,7 +47,7 @@ The objective of this project is to develop a machine learning model capable of 
 - Versicolor
 - Virginica
 
-## 🛠️ Technologies Used
+## Technologies Used
 - Python
 - Jupyter Notebook
 - Visual Studio Code
@@ -58,14 +58,14 @@ The objective of this project is to develop a machine learning model capable of 
 - Scikit-learn
 - Git & GitHub
 
-## 🤖 Machine Learning Models
+## Machine Learning Models
 - Logistic Regression
 - K-Nearest Neighbors (KNN)
 - Decision Tree
 - Random Forest
 Models were evaluated using Accuracy, Confusion Matrix, and Classification Report.
 
-## 🔄 Project Workflow
+## Project Workflow
 1. Load Dataset
 2. Exploratory Data Analysis (EDA)
 3. Data Visualization
@@ -75,7 +75,7 @@ Models were evaluated using Accuracy, Confusion Matrix, and Classification Repor
 7. Model Comparison
 8. Best Model Selection
 
-## ✨ Features
+## Features
 - Exploratory Data Analysis (EDA)
 - Data Visualization
 - Four ML Classification Models
@@ -103,13 +103,13 @@ IRIS_FLOWER_CLASSIFICATION/
 ├── README.md
 └── requirements.txt
 ```
-## ⚙️ Installation
+## Installation
 1. Clone the repository.
 2. Install the required libraries.
 3. Open the Jupyter Notebook.
 4. Run all the cells.
 
-## 📦 Requirements
+## Requirements
 Install the required libraries using:
 ```bash
 pip install -r requirements.txt
